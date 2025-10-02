@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Water Business Consultation - Pure Drop Technicals | South Africa</title>
+    <meta name="description" content="Get a free consultation for your water business. Submit your requirements and our experts will provide a customized solution and quote within 24 hours.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Pure Drop</h2>
+                <span>Technicals</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+                <li><a href="why-choose-us.html" class="nav-link">Why Choose Us</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="client-request.html" class="nav-link cta-nav active">Get Quote</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header client-request-header">
+        <div class="container">
+            <div class="header-hero-image">
+                <img src="imgs/containerized-mobile-water-treatment-plant-diagram.jpg" alt="Containerized mobile water treatment plant diagram showing our comprehensive solutions">
+            </div>
+            <h1>Request Your Free Water Business Consultation</h1>
+            <p>Tell us about your project and get a customized solution designed for your success</p>
+            <div class="consultation-benefits">
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <span>Free site assessment</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <span>Custom solution design</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <span>Detailed cost breakdown</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <span>24-hour response time</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Request Form -->
+    <section class="main-request-form">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-intro">
+                    <h2>Let's Build Your Water Business Together</h2>
+                    <p>Complete the form below and our water treatment experts will contact you within 24 hours with a customized proposal for your specific needs.</p>
+                </div>
+                
+                <form class="comprehensive-request-form" id="comprehensiveRequestForm">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-user"></i> Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company/Business Name (if applicable)</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                    </div>
+                    
+                    <!-- Project Details -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-hard-hat"></i> Project Details</h3>
+                        <div class="form-group">
+                            <label for="serviceType">Primary Service Interest *</label>
+                            <select id="serviceType" name="serviceType" required>
+                                <option value="">Select your primary interest...</option>
+                                <option value="water-shop-starter">Water Shop - Starter Package (R150k+)</option>
+                                <option value="water-shop-professional">Water Shop - Professional Package (R300k+)</option>
+                                <option value="water-shop-commercial">Water Shop - Commercial Package (R500k+)</option>
+                                <option value="commercial-small">Commercial Plant - Small Scale (R500k+)</option>
+                                <option value="commercial-industrial">Commercial Plant - Industrial Scale (R1.5M+)</option>
+                                <option value="commercial-municipal">Commercial Plant - Municipal Scale (R5M+)</option>
+                                <option value="alkaline-home">Alkaline System - Home/Office (R50k+)</option>
+                                <option value="alkaline-commercial">Alkaline System - Commercial (R150k+)</option>
+                                <option value="alkaline-industrial">Alkaline System - Industrial (R400k+)</option>
+                                <option value="containerized">Containerized Mobile Plant (R800k+)</option>
+                                <option value="maintenance">Maintenance & Support Services</option>
+                                <option value="consultation">General Consultation</option>
+                                <option value="other">Other (please specify below)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group" id="otherServiceGroup" style="display: none;">
+                            <label for="otherService">Please specify your service need:</label>
+                            <input type="text" id="otherService" name="otherService" placeholder="Describe your specific water treatment requirement...">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="location">Project Location (City/Town) *</label>
+                                <input type="text" id="location" name="location" required placeholder="e.g., Johannesburg, Cape Town, Durban">
+                            </div>
+                            <div class="form-group">
+                                <label for="timeline">Desired Timeline</label>
+                                <select id="timeline" name="timeline">
+                                    <option value="">When do you want to start?</option>
+                                    <option value="immediately">As soon as possible</option>
+                                    <option value="1-3months">Within 1-3 months</option>
+                                    <option value="3-6months">Within 3-6 months</option>
+                                    <option value="6-12months">Within 6-12 months</option>
+                                    <option value="exploring">Just exploring options</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Business Information -->
+                    <div class="form-section">
+                        <h3>💼 Business Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="businessStage">Business Stage</label>
+                                <select id="businessStage" name="businessStage">
+                                    <option value="">Select your current stage...</option>
+                                    <option value="new-entrepreneur">New entrepreneur (no water business experience)</option>
+                                    <option value="existing-business">Existing business looking to expand</option>
+                                    <option value="replacement">Replacing/upgrading existing system</option>
+                                    <option value="industrial-user">Industrial user needing process water</option>
+                                    <option value="institutional">Institution/organization</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Estimated Budget Range</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Select your budget range...</option>
+                                    <option value="under-100k">Under R100,000</option>
+                                    <option value="100-300k">R100,000 - R300,000</option>
+                                    <option value="300-500k">R300,000 - R500,000</option>
+                                    <option value="500k-1m">R500,000 - R1,000,000</option>
+                                    <option value="1m-3m">R1,000,000 - R3,000,000</option>
+                                    <option value="over-3m">Over R3,000,000</option>
+                                    <option value="flexible">Flexible based on recommendation</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="experience">Previous Water Business Experience</label>
+                            <textarea id="experience" name="experience" rows="3" placeholder="Tell us about any previous experience with water businesses, treatment systems, or related industries..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <!-- Technical Requirements -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-cog"></i> Technical Requirements</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="capacity">Expected Daily Water Production</label>
+                                <select id="capacity" name="capacity">
+                                    <option value="">Select expected daily production...</option>
+                                    <option value="under-1000l">Under 1,000 liters/day</option>
+                                    <option value="1000-5000l">1,000 - 5,000 liters/day</option>
+                                    <option value="5000-20000l">5,000 - 20,000 liters/day</option>
+                                    <option value="20000-50000l">20,000 - 50,000 liters/day</option>
+                                    <option value="50000-100000l">50,000 - 100,000 liters/day</option>
+                                    <option value="over-100000l">Over 100,000 liters/day</option>
+                                    <option value="unsure">Not sure - need recommendation</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="waterSource">Primary Water Source</label>
+                                <select id="waterSource" name="waterSource">
+                                    <option value="">Select your water source...</option>
+                                    <option value="municipal">Municipal tap water</option>
+                                    <option value="borehole">Borehole/groundwater</option>
+                                    <option value="river-stream">River/stream water</option>
+                                    <option value="tank-stored">Tank/stored water</option>
+                                    <option value="brackish">Brackish water</option>
+                                    <option value="unsure">Not sure/need assessment</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Special Requirements (check all that apply):</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="requirements[]" value="alkaline-water">
+                                    <span class="checkmark"></span>
+                                    Alkaline water production
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="requirements[]" value="bottling-line">
+                                    <span class="checkmark"></span>
+                                    Bottling and packaging line
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="requirements[]" value="remote-monitoring">
+                                    <span class="checkmark"></span>
+                                    Remote monitoring system
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="requirements[]" value="backup-power">
+                                    <span class="checkmark"></span>
+                                    Backup power system
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="requirements[]" value="mobile-portable">
+                                    <span class="checkmark"></span>
+                                    Mobile/portable solution
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="requirements[]" value="training-support">
+                                    <span class="checkmark"></span>
+                                    Comprehensive training program
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Additional Information -->
+                    <div class="form-section">
+                        <h3>📝 Additional Information</h3>
+                        <div class="form-group">
+                            <label for="notes">Additional Notes & Specific Requirements</label>
+                            <textarea id="notes" name="notes" rows="4" placeholder="Please share any additional details about your project, specific requirements, concerns, or questions you have..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hearAbout">How did you hear about Pure Drop Technicals?</label>
+                            <select id="hearAbout" name="hearAbout">
+                                <option value="">Select source...</option>
+                                <option value="google-search">Google Search</option>
+                                <option value="referral">Referral from friend/colleague</option>
+                                <option value="social-media">Social Media</option>
+                                <option value="existing-client">Existing Pure Drop client</option>
+                                <option value="trade-show">Trade show/exhibition</option>
+                                <option value="website">Direct website visit</option>
+                                <option value="advertisement">Advertisement</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-item consent-checkbox">
+                                <input type="checkbox" name="consent" value="yes" required>
+                                <span class="checkmark"></span>
+                                I consent to Pure Drop Technicals contacting me regarding this inquiry and understand that my information will be used in accordance with their privacy policy. *
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary btn-large">
+                            Submit Request for Free Consultation
+                        </button>
+                        <p class="submit-note">Our experts will review your request and contact you within 24 hours with a customized proposal.</p>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Contact Alternatives -->
+            <div class="contact-alternatives">
+                <h3>Prefer to Contact Us Directly?</h3>
+                <div class="alternatives-grid">
+                    <div class="alternative-item">
+                        <div class="alt-icon"><i class="fas fa-phone"></i></div>
+                        <h4>Call Our Experts</h4>
+                        <p>Speak directly with our water treatment specialists</p>
+                        <a href="tel:+27111234567" class="btn btn-secondary">+27 11 123 4567</a>
+                    </div>
+                    
+                    <div class="alternative-item">
+                        <div class="alt-icon">💬</div>
+                        <h4>WhatsApp Chat</h4>
+                        <p>Quick questions and immediate responses</p>
+                        <a href="https://wa.me/27111234567" class="btn btn-secondary" target="_blank">WhatsApp Us</a>
+                    </div>
+                    
+                    <div class="alternative-item">
+                        <div class="alt-icon"><i class="fas fa-envelope"></i></div>
+                        <h4>Send Email</h4>
+                        <p>Detailed technical inquiries and documentation</p>
+                        <a href="mailto:info@puredrop.co.za" class="btn btn-secondary">info@puredrop.co.za</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pure Drop Technicals</h3>
+                    <p>Professional water purification solutions for South Africa. Pure water. Pure profit. Pure Drop.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#water-shops">Water Shop Installations</a></li>
+                        <li><a href="services.html#commercial-plants">Commercial Plants</a></li>
+                        <li><a href="services.html#alkaline-systems">Alkaline Systems</a></li>
+                        <li><a href="services.html#maintenance">Maintenance & Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="why-choose-us.html">Why Choose Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> info@puredrop.co.za</p>
+                    <p><i class="fas fa-phone"></i> +27 11 123 4567</p>
+                    <p>📍 Johannesburg, South Africa</p>
+                    <a href="https://wa.me/27111234567" class="whatsapp-btn">💬 WhatsApp Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pure Drop Technicals Pty Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header" id="chatbotHeader">
+            <span>PureDrop Assistant</span>
+            <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="bot-message">
+                <p>Hi, I'm PureDrop Assistant. How can I help you today?</p>
+                <div class="quick-options">
+                    <button class="quick-option" data-question="services">Our Services</button>
+                    <button class="quick-option" data-question="pricing">Pricing Info</button>
+                    <button class="quick-option" data-question="consultation">Free Consultation</button>
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Type your question...">
+            <button id="chatbotSend">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Enhanced form functionality for client request page
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceTypeSelect = document.getElementById('serviceType');
+            const otherServiceGroup = document.getElementById('otherServiceGroup');
+            const comprehensiveForm = document.getElementById('comprehensiveRequestForm');
+            
+            // Show/hide other service field
+            if (serviceTypeSelect && otherServiceGroup) {
+                serviceTypeSelect.addEventListener('change', function() {
+                    if (this.value === 'other') {
+                        otherServiceGroup.style.display = 'block';
+                        otherServiceGroup.querySelector('input').required = true;
+                    } else {
+                        otherServiceGroup.style.display = 'none';
+                        otherServiceGroup.querySelector('input').required = false;
+                    }
+                });
+            }
+            
+            // Enhanced form submission
+            if (comprehensiveForm) {
+                comprehensiveForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get all form data
+                    const formData = new FormData(this);
+                    
+                    // Get selected requirements
+                    const requirements = [];
+                    const reqCheckboxes = document.querySelectorAll('input[name="requirements[]"]');
+                    reqCheckboxes.forEach(checkbox => {
+                        if (checkbox.checked) {
+                            requirements.push(checkbox.value);
+                        }
+                    });
+                    
+                    // Create comprehensive email content
+                    let emailContent = `COMPREHENSIVE WATER BUSINESS REQUEST - Pure Drop Technicals\n\n`;
+                    emailContent += `=== PERSONAL INFORMATION ===\n`;
+                    emailContent += `Name: ${formData.get('firstName')} ${formData.get('lastName')}\n`;
+                    emailContent += `Email: ${formData.get('email')}\n`;
+                    emailContent += `Phone: ${formData.get('phone')}\n`;
+                    emailContent += `Company: ${formData.get('company') || 'Not specified'}\n\n`;
+                    
+                    emailContent += `=== PROJECT DETAILS ===\n`;
+                    emailContent += `Service Interest: ${formData.get('serviceType')}\n`;
+                    if (formData.get('serviceType') === 'other' && formData.get('otherService')) {
+                        emailContent += `Other Service Details: ${formData.get('otherService')}\n`;
+                    }
+                    emailContent += `Location: ${formData.get('location')}\n`;
+                    emailContent += `Timeline: ${formData.get('timeline') || 'Not specified'}\n\n`;
+                    
+                    emailContent += `=== BUSINESS INFORMATION ===\n`;
+                    emailContent += `Business Stage: ${formData.get('businessStage') || 'Not specified'}\n`;
+                    emailContent += `Budget Range: ${formData.get('budget') || 'Not specified'}\n`;
+                    emailContent += `Previous Experience: ${formData.get('experience') || 'None specified'}\n\n`;
+                    
+                    emailContent += `=== TECHNICAL REQUIREMENTS ===\n`;
+                    emailContent += `Expected Daily Production: ${formData.get('capacity') || 'Not specified'}\n`;
+                    emailContent += `Water Source: ${formData.get('waterSource') || 'Not specified'}\n`;
+                    if (requirements.length > 0) {
+                        emailContent += `Special Requirements: ${requirements.join(', ')}\n`;
+                    }
+                    emailContent += `\n`;
+                    
+                    emailContent += `=== ADDITIONAL INFORMATION ===\n`;
+                    emailContent += `Additional Notes: ${formData.get('notes') || 'None'}\n`;
+                    emailContent += `Heard About Us: ${formData.get('hearAbout') || 'Not specified'}\n\n`;
+                    
+                    emailContent += `Submitted on: ${new Date().toLocaleString()}\n`;
+                    emailContent += `Client has provided consent for contact.`;
+                    
+                    // Create mailto link
+                    const subject = encodeURIComponent('COMPREHENSIVE Water Business Request - Pure Drop Technicals');
+                    const body = encodeURIComponent(emailContent);
+                    const mailtoLink = `mailto:info@puredrop.co.za?subject=${subject}&body=${body}`;
+                    
+                    // Open email client
+                    window.location.href = mailtoLink;
+                    
+                    // Show enhanced success message
+                    showNotification('Thank you for your comprehensive request! We\'ll review your detailed requirements and contact you within 24 hours with a customized proposal.', 'success');
+                    
+                    // Reset form
+                    this.reset();
+                    if (otherServiceGroup) {
+                        otherServiceGroup.style.display = 'none';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
